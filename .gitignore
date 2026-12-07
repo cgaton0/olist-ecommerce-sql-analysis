@@ -1,0 +1,10 @@
+# Downloaded Olist source data (keep local; do not commit)
+/data/
+
+# PyCharm project settings
+/.idea/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
